@@ -30,7 +30,7 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 # Blissify
 BLISS_BUILD_VARIANT := vanilla
 
--include vendor/private/keys/keys.mk
+-include vendor/lineage-priv/keys/keys.mk
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=Xiaomi/blossom/blossom:17/UP1A.231005.007.A1/eng.fiyuu:userdebug/release-keys
