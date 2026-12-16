@@ -32,6 +32,8 @@ TARGET_SUPPORTS_QUICK_TAP := false
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
+CLOVER_MAINTAINER := fiyuu | フィユウ
+
 -include vendor/lineage-priv/keys/keys.mk
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
