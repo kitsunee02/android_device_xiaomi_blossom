@@ -37,4 +37,4 @@ CLOVER_MAINTAINER := fiyuu | フィユウ
 -include vendor/lineage-priv/keys/keys.mk
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildFingerprint=Xiaomi/blossom/blossom:16/BP41.250822.010/eng.fiyuu:userdebug/release-keys
+    BuildFingerprint=Xiaomi/blossom/blossom:17/CP4A.261205.010/eng.fiyuu:userdebug/release-keys
