@@ -32,7 +32,7 @@ TARGET_SUPPORTS_QUICK_TAP := false
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
-CLOVER_MAINTAINER := fiyuu | フィユウ
+CLOVER_MAINTAINER := kitsune | キツネ
 
 -include vendor/lineage-priv/keys/keys.mk
 
