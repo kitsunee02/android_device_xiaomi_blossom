@@ -27,5 +27,12 @@ PRODUCT_BRAND := Redmi
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
+AVIUM_MAINTAINER := kitsune | キツネ
+AVIUM_VERSION_APPEND_TIME_OF_DAY := true
+AVIUM_SETTINGS_SOC_MODEL_NAME := MediaTek Potato G25
+AVIUM_SETTINGS_DEVICE_CODENAME := Xiaomi Blossom
+WITH_GMS := false
+AVIUM_FORCE_SET_FAKE_PROP := true
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildFingerprint=google/blossom/blossom:17/CP2A.260105.004.E1/14587043:user/release-keys
+    BuildFingerprint=Xiaomi/blossom/blossom:17/CP4A.261205.010/eng.fiyuu:userdebug/release-keys
